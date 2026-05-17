@@ -104,7 +104,7 @@
   <!-- ════════════════════════════════════════════════════════════
        4. STATS
   ════════════════════════════════════════════════════════════ -->
-  <section id="stats" class="fade-up">
+  <section id="stats">
     <div class="stats-inner">
 
       <div class="stat-item">
@@ -395,7 +395,7 @@
       });
       fadeObserver.unobserve(el);
     });
-  }, { threshold: 0.14 });
+  }, { threshold: 0.08, rootMargin: '0px 0px 200px 0px' });
 
   document.querySelectorAll('.fade-up').forEach(el => fadeObserver.observe(el));
 
