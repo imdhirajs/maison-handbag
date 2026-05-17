@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1A1612" />
+  <title>Maison — Drop 01</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="preloading">
+
+  <!-- ── PRELOADER ────────────────────────────────────────────── -->
+  <div id="preloader">
+    <p id="preloader-brand">
+      <span>M</span><span>A</span><span>I</span><span>S</span><span>O</span><span>N</span>
+    </p>
+    <div id="preloader-line"></div>
+  </div>
+
+  <!-- ── NAV ──────────────────────────────────────────────────── -->
+  <nav id="nav">
+    <span class="nav-brand">Maison</span>
+    <a href="#waitlist" class="nav-cta">Join Drop 02</a>
+  </nav>
+
+  <!-- ── CURSOR ───────────────────────────────────────────────── -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"><span id="cursor-label">View</span></div>
+
+  <!-- ── SCROLL PROGRESS ──────────────────────────────────────── -->
+  <div id="scroll-progress"></div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       1. SCROLL-CINEMATIC HERO
+  ════════════════════════════════════════════════════════════ -->
+  <section id="hero">
+    <div id="hero-sticky">
+
+      <img id="hero-fallback" src="/hero-2-emerging.png" alt="" />
+
+      <video
+        id="hero-video"
+        src="/bag-story-final.mp4"
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+
+      <div id="hero-overlay">
+        <span id="hero-line-1">Built for how</span>
+        <span id="hero-line-2">you actually live.</span>
+        <p id="hero-text-2">Drop 01</p>
+        <div id="hero-cta">
+          <a href="#waitlist" class="btn-hero">Join the next drop</a>
+        </div>
+      </div>
+
+      <div id="scroll-hint">
+        <div class="scroll-hint-bar"></div>
+        <span class="scroll-hint-text">Scroll</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ───────────────────────────────────────────────── -->
+  <div id="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Drop 01&nbsp;&nbsp;·&nbsp;&nbsp;Cognac&nbsp;&nbsp;·&nbsp;&nbsp;Black&nbsp;&nbsp;·&nbsp;&nbsp;Stone&nbsp;&nbsp;·&nbsp;&nbsp;Handmade in Italy&nbsp;&nbsp;·&nbsp;&nbsp;Limited Run&nbsp;&nbsp;·&nbsp;&nbsp;Florence Workshop&nbsp;&nbsp;·&nbsp;&nbsp;14 Hours Per Bag&nbsp;&nbsp;·&nbsp;&nbsp;60 Pieces Per Drop&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+      <span>Drop 01&nbsp;&nbsp;·&nbsp;&nbsp;Cognac&nbsp;&nbsp;·&nbsp;&nbsp;Black&nbsp;&nbsp;·&nbsp;&nbsp;Stone&nbsp;&nbsp;·&nbsp;&nbsp;Handmade in Italy&nbsp;&nbsp;·&nbsp;&nbsp;Limited Run&nbsp;&nbsp;·&nbsp;&nbsp;Florence Workshop&nbsp;&nbsp;·&nbsp;&nbsp;14 Hours Per Bag&nbsp;&nbsp;·&nbsp;&nbsp;60 Pieces Per Drop&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       2. PRODUCT — DROP 01
+  ════════════════════════════════════════════════════════════ -->
+  <section id="product">
+    <div class="product-grid">
+
+      <div class="product-image-wrap img-reveal">
+        <img src="/product-drop01.png" alt="Drop 01 — Cognac" data-parallax="-0.14" />
+      </div>
+
+      <div class="product-copy fade-up">
+        <span class="product-label">Drop 01 — Cognac</span>
+        <h2 class="product-headline split-target">The first one.</h2>
+        <p class="product-body">Structured top-handle. Hand-stitched edges. Made to be your daily anchor.</p>
+        <p class="product-quote">"First worn by 35 people across 12 countries."</p>
+        <a href="#waitlist" class="btn-dark btn-magnetic">Join the next drop</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════
+       3. QUOTE SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="quote" class="fade-up">
+    <p class="quote-body split-target">"The decision to carry something beautiful is, in itself, an act of becoming."</p>
+    <div class="quote-rule"></div>
+    <span class="quote-attr">Maison — on why this bag exists</span>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════
+       4. STATS
+  ════════════════════════════════════════════════════════════ -->
+  <section id="stats" class="fade-up">
+    <div class="stats-inner">
+
+      <div class="stat-item">
+        <span class="stat-number" data-target="35">0</span>
+        <span class="stat-label">Women.<br>First run.</span>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-number" data-target="12">0</span>
+        <span class="stat-label">Countries.<br>Day one.</span>
+      </div>
+
+      <div class="stat-item">
+        <span class="stat-number" data-target="14"><span id="stat-hours">0</span><span class="stat-unit">h</span></span>
+        <span class="stat-label">Per bag.<br>No shortcuts.</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── FULL-WIDTH DIVIDER IMAGE ──────────────────────────────── -->
+  <div id="divider-image">
+    <img src="/divider-hands.png" alt="" data-parallax="-0.10" />
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       5. COLORWAY SELECTOR
+  ════════════════════════════════════════════════════════════ -->
+  <section id="colorways" class="fade-up">
+    <h2 class="colorways-heading split-target">Available in three.</h2>
+
+    <div class="colorways-grid">
+
+      <div class="colorway-card active img-reveal" style="transition-delay:0s" data-color="cognac">
+        <img src="/product-drop01.png" alt="Cognac" />
+        <p class="colorway-name">Cognac</p>
+      </div>
+
+      <div class="colorway-card img-reveal" style="transition-delay:0.18s" data-color="black">
+        <img src="/colorway-black.png" alt="Black" />
+        <p class="colorway-name">Black</p>
+      </div>
+
+      <div class="colorway-card img-reveal" style="transition-delay:0.36s" data-color="stone">
+        <img src="/colorway-stone.png" alt="Stone" />
+        <p class="colorway-name">Stone</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════
+       6. CRAFT SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="craft">
+    <div class="craft-grid">
+
+      <div class="craft-copy fade-up">
+        <span class="craft-label">The Making</span>
+        <h2 class="craft-headline split-target">Made slowly.<br>Numbered carefully.</h2>
+        <p class="craft-body">Each piece leaves our Florence workshop with a hand-stitched serial number inside. No two are identical. Yours will be one of sixty. That is not a marketing line. It is a production constraint.</p>
+        <p class="craft-detail">Vegetable-tanned leather. Hand-stitched edges. 14 hours per bag.</p>
+      </div>
+
+      <div class="craft-image-wrap img-reveal">
+        <img src="/product-drop01.png" alt="Craftsmanship detail" data-parallax="-0.12" />
+        <span class="craft-watermark">#001</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════
+       7. WAITLIST — SPLIT LAYOUT
+  ════════════════════════════════════════════════════════════ -->
+  <section id="waitlist">
+    <div class="waitlist-grid">
+
+      <!-- Left: full-height bag image -->
+      <div class="waitlist-image img-reveal">
+        <img src="/waitlist-bag.png" alt="" data-parallax="-0.10" />
+      </div>
+
+      <!-- Right: form content -->
+      <div class="waitlist-content fade-up">
+        <span class="waitlist-eyebrow">Drop 02</span>
+        <h2 class="waitlist-headline split-target">Be first.</h2>
+        <p class="waitlist-sub">Drops twice a year.<br>No noise in between.</p>
+
+        <form class="waitlist-form" onsubmit="handleWaitlist(event)">
+          <input
+            class="waitlist-input"
+            type="email"
+            placeholder="your email"
+            required
+            autocomplete="email"
+          />
+          <button type="submit" class="waitlist-btn btn-magnetic">Notify me</button>
+        </form>
+
+        <p class="waitlist-note">This is not a newsletter. It is a twice-yearly drop notification.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════
+       8. FOOTER
+  ════════════════════════════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">Maison</div>
+      <div class="footer-col">Handmade in Italy</div>
+      <div class="footer-col"><a href="#" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <p class="footer-copy">© 2026 — All pieces are made in limited runs.</p>
+  </footer>
+
+  <script>
+  /* ════════════════════════════════════════════════════════════
+     PRELOADER
+  ════════════════════════════════════════════════════════════ */
+  (function() {
+    const el      = document.getElementById('preloader');
+    const letters = document.querySelectorAll('#preloader-brand span');
+    const line    = document.getElementById('preloader-line');
+
+    letters.forEach((l, i) => {
+      setTimeout(() => {
+        l.style.opacity   = '1';
+        l.style.transform = 'translateY(0)';
+      }, 180 + i * 70);
+    });
+
+    setTimeout(() => { line.classList.add('drawn'); }, 620);
+
+    setTimeout(() => {
+      el.classList.add('slide-up');
+      document.body.classList.remove('preloading');
+      document.getElementById('nav').classList.add('visible');
+      document.getElementById('scroll-hint').classList.add('visible');
+    }, 1700);
+  })();
+
+  /* ════════════════════════════════════════════════════════════
+     DUAL CURSOR
+  ════════════════════════════════════════════════════════════ */
+  const dot  = document.getElementById('cursor-dot');
+  const ring = document.getElementById('cursor-ring');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.left = mx + 'px';
+    dot.style.top  = my + 'px';
+  });
+
+  (function lerpRing() {
+    rx += (mx - rx) * 0.10;
+    ry += (my - ry) * 0.10;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    requestAnimationFrame(lerpRing);
+  })();
+
+  document.querySelectorAll('a, button, .colorway-card, .nav-cta').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('hovered'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('hovered'));
+  });
+
+  document.querySelectorAll('.product-image-wrap, .craft-image-wrap, #divider-image, .colorway-card').forEach(el => {
+    el.addEventListener('mouseenter', () => { ring.classList.add('view-mode'); ring.classList.remove('hovered'); });
+    el.addEventListener('mouseleave', () => ring.classList.remove('view-mode'));
+  });
+
+  /* ════════════════════════════════════════════════════════════
+     NAV — SHOW / HIDE ON SCROLL
+  ════════════════════════════════════════════════════════════ */
+  const nav = document.getElementById('nav');
+  let lastY = 0;
+
+  /* ════════════════════════════════════════════════════════════
+     SCROLL PROGRESS
+  ════════════════════════════════════════════════════════════ */
+  const progressBar = document.getElementById('scroll-progress');
+
+  function updateProgress() {
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.height = docH > 0 ? (window.scrollY / docH * 100) + '%' : '0%';
+  }
+
+  function updateNav() {
+    const y = window.scrollY;
+    if (y > lastY && y > 100) nav.classList.add('nav-hidden');
+    else nav.classList.remove('nav-hidden');
+    if (y > 60) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+    lastY = y;
+  }
+
+  /* ════════════════════════════════════════════════════════════
+     HERO — SCROLL-CINEMATIC WITH LERP VIDEO
+  ════════════════════════════════════════════════════════════ */
+  const video       = document.getElementById('hero-video');
+  const heroLine1   = document.getElementById('hero-line-1');
+  const heroLine2   = document.getElementById('hero-line-2');
+  const heroText2   = document.getElementById('hero-text-2');
+  const heroCta     = document.getElementById('hero-cta');
+  const heroSection = document.getElementById('hero');
+  const scrollHint  = document.getElementById('scroll-hint');
+
+  let vDuration = 0, vTarget = 0, vCurrent = 0;
+
+  video.addEventListener('loadedmetadata', () => { vDuration = video.duration; video.pause(); video.currentTime = 0; });
+  if (video.readyState >= 1) { vDuration = video.duration; video.pause(); video.currentTime = 0; }
+
+  (function lerpVideo() {
+    vCurrent += (vTarget - vCurrent) * 0.065;
+    if (vDuration > 0 && Math.abs(vTarget - vCurrent) > 0.0008) {
+      video.currentTime = vCurrent;
+    }
+    requestAnimationFrame(lerpVideo);
+  })();
+
+  function applyLineFade(el, p, i0, i1, o0, o1) {
+    let opacity, ty;
+    if      (p < i0) { opacity = 0;                        ty = 18; }
+    else if (p < i1) { opacity = (p-i0)/(i1-i0);          ty = 18*(1-opacity); }
+    else if (p < o0) { opacity = 1;                        ty = 0;  }
+    else if (p < o1) { opacity = 1-(p-o0)/(o1-o0);        ty = 0;  }
+    else             { opacity = 0;                        ty = 0;  }
+    el.style.opacity   = opacity;
+    el.style.transform = 'translateY(' + ty + 'px)';
+  }
+
+  function handleHeroScroll() {
+    const max = heroSection.offsetHeight - window.innerHeight;
+    const p   = Math.min(Math.max(window.scrollY / max, 0), 1);
+
+    vTarget = p * vDuration;
+
+    applyLineFade(heroLine1, p, 0,    0.12, 0.22, 0.32);
+    applyLineFade(heroLine2, p, 0.04, 0.16, 0.22, 0.32);
+
+    heroText2.style.opacity = p < 0.65 ? 0 : p < 0.75 ? (p-0.65)/0.10 : 1;
+
+    if (p >= 0.80) {
+      heroCta.classList.add('visible');
+      heroCta.style.opacity = Math.min((p-0.80)/0.10, 1);
+    } else {
+      heroCta.classList.remove('visible');
+      heroCta.style.opacity = 0;
+    }
+
+    scrollHint.style.opacity = p < 0.04 ? 1 : Math.max(0, 1 - (p - 0.04) * 25);
+  }
+
+  /* ════════════════════════════════════════════════════════════
+     WORD-SPLIT UTILITY
+  ════════════════════════════════════════════════════════════ */
+  function splitWords(el) {
+    if (!el || el.dataset.split) return;
+    el.dataset.split = 'true';
+    const html  = el.innerHTML;
+    const lines = html.split(/<br\s*\/?>/i);
+    el.innerHTML = lines.map(line => {
+      return line.trim().split(/\s+/).map(word =>
+        '<span class="word"><span class="word-inner">' + word + '</span></span>'
+      ).join(' ');
+    }).join('<br>');
+  }
+
+  document.querySelectorAll('.split-target').forEach(splitWords);
+
+  /* ════════════════════════════════════════════════════════════
+     INTERSECTION OBSERVERS
+  ════════════════════════════════════════════════════════════ */
+
+  // fade-up sections
+  const fadeObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      el.classList.add('visible');
+      // stagger word reveals inside this section
+      el.querySelectorAll('.word-inner').forEach((w, i) => {
+        setTimeout(() => w.classList.add('up'), i * 58);
+      });
+      fadeObserver.unobserve(el);
+    });
+  }, { threshold: 0.14 });
+
+  document.querySelectorAll('.fade-up').forEach(el => fadeObserver.observe(el));
+
+  // standalone split-target elements not inside fade-up
+  const wordObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.querySelectorAll('.word-inner').forEach((w, i) => {
+        setTimeout(() => w.classList.add('up'), i * 58);
+      });
+      wordObserver.unobserve(entry.target);
+    });
+  }, { threshold: 0.25 });
+
+  document.querySelectorAll('.split-target').forEach(el => {
+    if (!el.closest('.fade-up')) wordObserver.observe(el);
+  });
+
+  // image reveals — threshold 0 fires the instant any pixel enters viewport
+  const clipObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      clipObserver.unobserve(entry.target);
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.img-reveal').forEach(el => clipObserver.observe(el));
+
+  // Scroll-based fallback: any img-reveal above viewport bottom gets revealed
+  function revealInView() {
+    const vh = window.innerHeight;
+    document.querySelectorAll('.img-reveal:not(.visible)').forEach(el => {
+      if (el.getBoundingClientRect().top < vh + 80) {
+        el.classList.add('visible');
+      }
+    });
+  }
+
+  /* ════════════════════════════════════════════════════════════
+     STATS COUNTER
+  ════════════════════════════════════════════════════════════ */
+  function countUp(el, target, duration) {
+    const start = performance.now();
+    (function tick(now) {
+      const t = Math.min((now - start) / duration, 1);
+      const e = 1 - Math.pow(2, -10 * t);
+      el.textContent = Math.round(e * target);
+      if (t < 1) requestAnimationFrame(tick);
+    })(start);
+  }
+
+  const statsEl = document.getElementById('stats');
+  if (statsEl) {
+    new IntersectionObserver(entries => {
+      if (!entries[0].isIntersecting) return;
+      // first two plain stat numbers
+      const n35 = document.querySelector('.stat-number[data-target="35"]');
+      const n12 = document.querySelector('.stat-number[data-target="12"]');
+      const nHours = document.getElementById('stat-hours');
+      if (n35)    setTimeout(() => countUp(n35,    35, 2000),   0);
+      if (n12)    setTimeout(() => countUp(n12,    12, 2000), 180);
+      if (nHours) setTimeout(() => countUp(nHours, 14, 2000), 360);
+    }, { threshold: 0.4 }).observe(statsEl);
+  }
+
+  /* ════════════════════════════════════════════════════════════
+     PARALLAX
+  ════════════════════════════════════════════════════════════ */
+  function updateParallax() {
+    document.querySelectorAll('[data-parallax]').forEach(img => {
+      const speed  = parseFloat(img.dataset.parallax);
+      const rect   = img.parentElement.getBoundingClientRect();
+      const center = rect.top + rect.height / 2 - window.innerHeight / 2;
+      img.style.transform = 'translateY(' + (center * speed) + 'px)';
+    });
+  }
+
+  /* ════════════════════════════════════════════════════════════
+     MAGNETIC BUTTONS
+  ════════════════════════════════════════════════════════════ */
+  document.querySelectorAll('.btn-magnetic').forEach(btn => {
+    btn.addEventListener('mousemove', e => {
+      const r = btn.getBoundingClientRect();
+      const x = (e.clientX - r.left - r.width  / 2) * 0.28;
+      const y = (e.clientY - r.top  - r.height / 2) * 0.28;
+      btn.style.transform = 'translate(' + x + 'px, ' + y + 'px)';
+    });
+    btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
+  });
+
+  /* ════════════════════════════════════════════════════════════
+     COLORWAY SELECTOR
+  ════════════════════════════════════════════════════════════ */
+  document.querySelectorAll('.colorway-card').forEach(card => {
+    card.addEventListener('click', () => {
+      document.querySelectorAll('.colorway-card').forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+    });
+  });
+
+  /* ════════════════════════════════════════════════════════════
+     WAITLIST FORM
+  ════════════════════════════════════════════════════════════ */
+  function handleWaitlist(e) {
+    e.preventDefault();
+    const input = e.target.querySelector('.waitlist-input');
+    const btn   = e.target.querySelector('.waitlist-btn');
+    btn.textContent   = "You're on the list.";
+    btn.style.background = 'var(--leather)';
+    input.value    = '';
+    input.disabled = true;
+  }
+
+  /* ════════════════════════════════════════════════════════════
+     MASTER SCROLL HANDLER
+  ════════════════════════════════════════════════════════════ */
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      requestAnimationFrame(() => {
+        handleHeroScroll();
+        updateProgress();
+        updateNav();
+        updateParallax();
+        revealInView();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+
+  // init — reveal anything already on screen + run parallax
+  handleHeroScroll();
+  updateProgress();
+  updateParallax();
+  revealInView();
+
+  // safety net: after 2s reveal anything still hidden (e.g. fast scrollers)
+  setTimeout(revealInView, 2000);
+  </script>
+
+</body>
+</html>
